@@ -35,4 +35,5 @@ Install Lean 4 using `elan`, then run:
 A preprint version of the manuscript is available on Zenodo.
 
 PDF: https://doi.org/10.5281/zenodo.20530305
+
 DOI: 10.5281/zenodo.20530305
